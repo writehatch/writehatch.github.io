@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://writehatch.github.io/sitemap.xml
+Sitemap: https://writehatch.github.io/sitemap-index.xml
